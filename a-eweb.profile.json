@@ -1,0 +1,18 @@
+{
+  "site": "baliyogaexperience",
+  "originalUrl": "https://www.baliyogaexperience.com",
+  "originalDomain": "baliyogaexperience.com",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Courgette", "allowed": ["Courgette", "Jost"], "maxFamilies": 2 },
+  "colours": { "brand": ["#3d2416", "#e8892b"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#12 Organic Modernism", "supporting": ["3D / Spatial UI"], "layout": ["one-screen frames", "#27 Bento Grid"], "interaction": ["#72 Scroll-Triggered Animation", "3D tilt cards", "scroll-scrubbed 3D gallery ring"] },
+  "notes": ["Logo is an image; script letterforms matched to Courgette (headings, menu, buttons); Jost pairs with the EXPERIENCE caps for body text."]
+}
